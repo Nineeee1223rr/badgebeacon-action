@@ -1,3 +1,9 @@
+<p align="left">
+  <a href="https://badgebeacon.com">
+    <img src="https://badgebeacon.com/logos/badgebeacon-wordmark.png" alt="BadgeBeacon" height="38" />
+  </a>
+</p>
+
 # BadgeBeacon GitHub Action — Issue Verifiable Digital Certificates
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-BadgeBeacon%20Issue%20Verifiable%20Certificate-blue)](https://github.com/marketplace/actions/badgebeacon-issue-verifiable-certificate)
