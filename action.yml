@@ -1,0 +1,62 @@
+name: "BadgeBeacon Issue Verifiable Certificate"
+description: "Automatically issue Ed25519-signed verifiable digital certificates via BadgeBeacon from GitHub Actions workflows."
+author: "BadgeBeacon"
+branding:
+  icon: "award"
+  color: "blue"
+
+inputs:
+  api-key:
+    description: "BadgeBeacon organization API key (store in GitHub Secrets as BADGEBEACON_API_KEY)"
+    required: true
+  template-id:
+    description: "Numeric certificate template ID from your BadgeBeacon Issuer Console"
+    required: true
+  holder-name:
+    description: "Full name of the certificate recipient"
+    required: true
+  holder-email:
+    description: "Optional recipient email address"
+    required: false
+    default: ""
+  issued-date:
+    description: "Optional issue date in YYYY-MM-DD format (defaults to today)"
+    required: false
+    default: ""
+  auto-email:
+    description: "Send the branded certificate email automatically when holder-email is set (true/false)"
+    required: false
+    default: "true"
+  api-base:
+    description: "BadgeBeacon API base URL"
+    required: false
+    default: "https://api.badgebeacon.com"
+
+outputs:
+  code:
+    description: "Issued certificate ID (e.g. BB-2026-ABC123)"
+    value: ${{ steps.issue.outputs.code }}
+  verification-url:
+    description: "Public live verification URL"
+    value: ${{ steps.issue.outputs.verification-url }}
+  pdf-url:
+    description: "Public A4 landscape PDF download URL"
+    value: ${{ steps.issue.outputs.pdf-url }}
+  status:
+    description: "Live status of the newly issued certificate"
+    value: ${{ steps.issue.outputs.status }}
+
+runs:
+  using: "composite"
+  steps:
+    - id: issue
+      shell: bash
+      env:
+        INPUT_API_KEY: ${{ inputs.api-key }}
+        INPUT_TEMPLATE_ID: ${{ inputs.template-id }}
+        INPUT_HOLDER_NAME: ${{ inputs.holder-name }}
+        INPUT_HOLDER_EMAIL: ${{ inputs.holder-email }}
+        INPUT_ISSUED_DATE: ${{ inputs.issued-date }}
+        INPUT_AUTO_EMAIL: ${{ inputs.auto-email }}
+        INPUT_API_BASE: ${{ inputs.api-base }}
+      run: node "${{ github.action_path }}/issue.mjs"
