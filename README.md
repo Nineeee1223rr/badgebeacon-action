@@ -1,11 +1,17 @@
-# BadgeBeacon GitHub Action
+# BadgeBeacon GitHub Action — Issue Verifiable Digital Certificates
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-BadgeBeacon%20Issue%20Verifiable%20Certificate-blue)](https://github.com/marketplace/actions/badgebeacon-issue-verifiable-certificate)
 [![Release](https://img.shields.io/github/v/release/Nineeee1223rr/badgebeacon-action)](https://github.com/Nineeee1223rr/badgebeacon-action/releases)
 
+**Languages:** [English](README.md) | [中文](README.zh-CN.md) | [Français](README.fr.md) | [Español](README.es.md)
+
 Issue **Ed25519-signed verifiable digital certificates** directly from GitHub Actions — no manual work, no spreadsheets, no PDFs to attach by hand.
 
 Perfect for **hackathons, open-source contributor recognition, coding bootcamps, and automated CI exam pipelines**: when a workflow finishes, every recipient gets a real certificate with a public verification link and a downloadable PDF.
+
+## What is a verifiable certificate?
+
+A verifiable certificate is a digital credential whose authenticity anyone can check online. Each BadgeBeacon certificate is **Ed25519-signed** and has a public verification page, so employers, event organizers, and recipients can confirm it is genuine in seconds — no login required, no need to contact the issuer.
 
 ## Features
 
@@ -96,6 +102,23 @@ Replace `template-id` with the numeric ID of your certificate template from the 
 | `verification-url` | Public live verification URL |
 | `pdf-url` | Public A4 landscape PDF download URL |
 | `status` | Live status of the newly issued certificate |
+
+## FAQ
+
+**What is a verifiable digital certificate?**
+A digital certificate whose authenticity can be checked online. Each BadgeBeacon certificate is Ed25519-signed and has a public verification page, so anyone can confirm it is genuine without contacting the issuer.
+
+**How do I issue a certificate with this action?**
+Add the action to a workflow, provide your BadgeBeacon API key (as a GitHub Secret), a template ID, and the recipient's name. The action calls the BadgeBeacon API and returns the certificate ID, verification URL, and PDF link.
+
+**What do I need before using this action?**
+A BadgeBeacon issuer account, an organization API key (from Issuer Console → Integrations & Webhooks), and a certificate template ID from your Issuer Console.
+
+**Can recipients verify the certificate without an account?**
+Yes. The verification page is public — anyone with the link can open it and confirm the certificate is valid, no login required.
+
+**Is the certificate a PDF I can print?**
+Yes. Every issued certificate has a downloadable A4 landscape PDF.
 
 ## Links
 
