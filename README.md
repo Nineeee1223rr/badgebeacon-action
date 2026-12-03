@@ -7,6 +7,20 @@ Issue **Ed25519-signed verifiable digital certificates** directly from GitHub Ac
 
 Perfect for **hackathons, open-source contributor recognition, coding bootcamps, and automated CI exam pipelines**: when a workflow finishes, every recipient gets a real certificate with a public verification link and a downloadable PDF.
 
+## Features
+
+- **Cryptographically signed** — every certificate is Ed25519-signed, so anyone can verify it is genuine.
+- **Instant public verification** — each certificate gets a live verification page anyone can open, no login required.
+- **Printable PDF** — a downloadable A4 landscape PDF is generated for every certificate.
+- **Automatic email** — the branded certificate email can be sent to the recipient automatically.
+- **Zero-dependency runner** — the action runs on Node.js with no extra dependencies to install.
+
+## How it works
+
+1. Your workflow calls this action with a template ID and the recipient's name.
+2. The action issues the certificate through the BadgeBeacon API.
+3. You get back the certificate ID, a public verification URL, and a PDF download link — ready to share or print.
+
 ## What you get
 
 Each run issues one certificate and returns everything you need to share it:
