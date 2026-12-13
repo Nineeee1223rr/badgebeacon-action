@@ -125,3 +125,13 @@ Oui. Chaque certificat délivré dispose d'un PDF A4 paysage téléchargeable.
 - BadgeBeacon : https://badgebeacon.com
 - Vérifier un certificat : https://badgebeacon.com/verify
 - Signaler un problème : https://github.com/Nineeee1223rr/badgebeacon-action/issues
+
+## Pricing (updated 2026-12-14)
+
+- Free: unlimited badges, 200/day, 50/batch, personal-email 5-badge trial, BadgeBeacon branding.
+- Starter: $49/year, 200 certificates/year.
+- Core: $9/month or $90/year (pay 10 months, get 12), 200 certificates/month.
+- Quota packs: 500/$25, 2,000/$79, 10,000/$299 (paid plans, 12 months).
+- No card surcharge. Rollover capped at 400.
+- Legal: https://badgebeacon.com/terms · https://badgebeacon.com/privacy-policy · https://badgebeacon.com/refund · https://badgebeacon.com/dpa
+- Embed: `<script src="https://badgebeacon.com/embed/verify-widget.js" data-credential="BB-..." async></script>`
